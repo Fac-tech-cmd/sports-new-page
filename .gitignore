@@ -1,0 +1,32 @@
+# .gitignore - Sports News Page
+
+# Dependencias
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# IDE y Editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de configuración local
+.env
+.env.local
+.env.*.local
+
+# Compilados y distribuciones
+dist/
+build/
+*.zip
+
+# Logs
+logs/
+*.log
+
+# OS
+Thumbs.db
+.DS_Store
