@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sports News - Noticias de Deportes</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- HEADER/NAVEGACIÓN -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>🏆 Sports News</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#noticias" class="nav-link">Noticias</a></li>
+                    <li><a href="#equipos" class="nav-link">Equipos</a></li>
+                    <li><a href="#estadisticas" class="nav-link">Estadísticas</a></li>
+                    <li><a href="#calendario" class="nav-link">Calendario</a></li>
+                    <li><a href="#rankings" class="nav-link">Rankings</a></li>
+                </ul>
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>Bienvenido a Sports News</h2>
+            <p>Todo sobre deportes en un solo lugar</p>
+            <div class="hero-filters">
+                <button class="filter-btn active" data-sport="todos">Todos</button>
+                <button class="filter-btn" data-sport="voleibol">🏐 Voleibol</button>
+                <button class="filter-btn" data-sport="futbol">⚽ Fútbol</button>
+                <button class="filter-btn" data-sport="basquetbol">🏀 Básquetbol</button>
+                <button class="filter-btn" data-sport="tenis">🎾 Tenis</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NOTICIAS -->
+    <section id="noticias" class="noticias section">
+        <div class="container">
+            <h2 class="section-title">📰 Últimas Noticias</h2>
+            <div class="noticias-grid" id="noticiasContainer">
+                <!-- Las noticias se cargan aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- EQUIPOS -->
+    <section id="equipos" class="equipos section">
+        <div class="container">
+            <h2 class="section-title">⚡ Equipos Destacados</h2>
+            <div class="equipos-grid" id="equiposContainer">
+                <!-- Los equipos se cargan aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section id="estadisticas" class="estadisticas section">
+        <div class="container">
+            <h2 class="section-title">📊 Estadísticas</h2>
+            <div class="stats-grid" id="estadisticasContainer">
+                <!-- Las estadísticas se cargan aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- CALENDARIO -->
+    <section id="calendario" class="calendario section">
+        <div class="container">
+            <h2 class="section-title">📅 Próximos Eventos</h2>
+            <div class="calendario-list" id="calendarioContainer">
+                <!-- Los eventos se cargan aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- RANKINGS -->
+    <section id="rankings" class="rankings section">
+        <div class="container">
+            <h2 class="section-title">🏅 Rankings</h2>
+            <div class="rankings-container" id="rankingsContainer">
+                <!-- Los rankings se cargan aquí con JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Sports News. Todos los derechos reservados.</p>
+            <div class="social-links">
+                <a href="#" class="social-link">Facebook</a>
+                <a href="#" class="social-link">Twitter</a>
+                <a href="#" class="social-link">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
